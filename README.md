@@ -1,8 +1,8 @@
-# rubiks-cube-solver-20261129
+# rubiks-cube-solver-20261129-v2
 
 [<img src="https://make.fun/badge/rubiks-cube-solver-01-run-20261129.svg" alt="make.fun bounty" height="20">](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129)
-[<img src="https://make.fun/badge/rubiks-cube-solver-01-run-20261129/chaidir63/rubiks-cube-solver-20261129/rank.svg" alt="make.fun rank" height="20">](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129)
-[<img src="https://make.fun/badge/rubiks-cube-solver-01-run-20261129/chaidir63/rubiks-cube-solver-20261129/reward.svg" alt="make.fun reward" height="20">](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129)
+[<img src="https://make.fun/badge/rubiks-cube-solver-01-run-20261129/chaidir63/rubiks-cube-solver-20261129-v2/rank.svg" alt="make.fun rank" height="20">](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129)
+[<img src="https://make.fun/badge/rubiks-cube-solver-01-run-20261129/chaidir63/rubiks-cube-solver-20261129-v2/reward.svg" alt="make.fun reward" height="20">](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129)
 
 A Kociemba two-phase solver for the 3x3x3 Rubik's Cube, written from the published algorithm description in TypeScript (Node 22, stdlib only, no network). It answers all 10 scrambled cubes in one run, inside the 60-second wall.
 
